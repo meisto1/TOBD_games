@@ -1,0 +1,10 @@
+age_band,review_band,population,sample
+up_to_1_year,30_to_299,29,29
+up_to_1_year,300_to_2999,19,19
+up_to_1_year,3000_plus,10,10
+1_to_3_years,30_to_299,4430,40
+1_to_3_years,300_to_2999,1555,40
+1_to_3_years,3000_plus,465,40
+over_3_years,30_to_299,19575,40
+over_3_years,300_to_2999,8402,40
+over_3_years,3000_plus,3319,40

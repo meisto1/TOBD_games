@@ -1,0 +1,21 @@
+{
+  "same_run_does_not_duplicate_rows": true,
+  "before": {
+    "catalog_games": 125855,
+    "json_games": 298,
+    "xml_games": 298,
+    "activity": 298,
+    "reviews": 15055,
+    "game_genres": 876,
+    "analytics": 298
+  },
+  "after": {
+    "catalog_games": 125855,
+    "json_games": 298,
+    "xml_games": 298,
+    "activity": 298,
+    "reviews": 15055,
+    "game_genres": 876,
+    "analytics": 298
+  }
+}

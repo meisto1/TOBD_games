@@ -1,0 +1,6 @@
+{
+  "n": 231,
+  "spearman_rating_activity": 0.22975001890311042,
+  "p_value_exploratory": 0.00043128416538268475,
+  "note": "Unadjusted exploratory association; the prespecified hypothesis is assessed by the held-out model comparison."
+}

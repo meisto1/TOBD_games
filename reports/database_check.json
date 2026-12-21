@@ -1,0 +1,13 @@
+{
+  "integrity": "ok",
+  "foreign_key_violations": [],
+  "rows": {
+    "catalog_games": 125855,
+    "json_games": 298,
+    "xml_games": 298,
+    "activity": 298,
+    "reviews": 15055,
+    "game_genres": 876,
+    "analytics": 298
+  }
+}

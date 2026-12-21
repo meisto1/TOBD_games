@@ -1,0 +1,5 @@
+﻿dataset,categorical,numeric,passes_3_plus_3
+catalog,3,3,True
+json_games,4,4,True
+reviews,4,5,True
+xml_games,4,4,True

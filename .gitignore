@@ -1,0 +1,11 @@
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+.env
+.env.*
+*.sqlite*
+data/raw/
+data/processed/*
+!data/processed/sample_ids.csv
+reports/*
+!reports/archived_2_5.json

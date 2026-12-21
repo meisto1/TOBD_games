@@ -1,0 +1,62 @@
+[
+  [
+    "Guzsvinecz T., Szűcs J. Length and sentiment analysis of reviews about top-level video game genres on the steam platform // Computers in Human Behavior. 2023. Vol. 149. Article 107955.",
+    "10.1016/j.chb.2023.107955",
+    "Авторы анализируют длину и эмоциональную окраску отзывов по жанрам. Для курсовой полезен принцип сравнения текстов внутри сопоставимых жанровых групп. Ограничение: результаты словарного анализа эмоций нельзя без проверки переносить на русскоязычный игровой сленг."
+  ],
+  [
+    "Hu H., Tian Y., Hassan S., Lin D. Analyzing Gamer Complaints in Reviews of Cross-Platform Video Games on Steam // 2023 IEEE Conference on Games (CoG). 2023. P. 1–8.",
+    "10.1109/CoG57401.2023.10333139",
+    "Исследование посвящено классификации жалоб на кроссплатформенные игры и проблемам их ПК-версий. В курсовой можно использовать различение технических проблем и претензий к игровым механикам. Ограничение: выборка кроссплатформенных игр не представляет весь каталог Steam."
+  ],
+  [
+    "Cunha L. R., Pessa A. A. B., Mendes R. S. Shape patterns in popularity series of video games // Chaos, Solitons & Fractals. 2024. Vol. 185. Article 115081.",
+    "10.1016/j.chaos.2024.115081",
+    "Авторы группируют временные ряды игровой активности по форме и выделяют пять типов динамики. Для курсовой это основание проводить повторные наблюдения. Ограничение: несколько недель сбора позволяют описать краткосрочные изменения, но не полный жизненный цикл игры."
+  ],
+  [
+    "Wirawan G. H., Kusuma G. P. Predicting the Number of Video Game Players on the Steam Platform Using Machine Learning and Time Lagged Features // International Journal of Advanced Computer Science and Applications. 2024. Vol. 15, No. 12.",
+    "10.14569/IJACSA.2024.0151237",
+    "Работа рассматривает прогноз числа игроков с использованием лаговых признаков и метаданных. Для курсовой полезна идея отделения информации, доступной до момента прогноза, от последующих наблюдений. Ограничение: исследование ста наиболее популярных игр может давать результаты, неприменимые к малым проектам."
+  ],
+  [
+    "Hu W., Wang Y., Xia R. Machine Learning-Based Steam Platform Game’s Popularity Analysis // Proceedings of the 1st International Conference on Data Science and Engineering (ICDSE 2024). 2024. P. 582–588.",
+    "10.5220/0012853800004547",
+    "Авторы сравнивают несколько алгоритмов машинного обучения для анализа популярности игр. Работа полезна как пример подготовки признаков и сопоставления моделей. В курсовой сначала следует выбрать понятное определение популярности: качество классификации зависит от способа формирования целевой переменной."
+  ],
+  [
+    "Kraemer T., Weiger W. H., Heidenreich S. Do all stars shine the same? Investigating the nonlinear effects of user and critic reviews on video game sales // Journal of Business Research. 2025. Vol. 188. Article 115034.",
+    "10.1016/j.jbusres.2024.115034",
+    "Исследование показывает нелинейный характер связей пользовательских и критических оценок с продажами. Для курсовой полезно проверять форму зависимости, а не ограничиваться одним коэффициентом корреляции. Ограничение: продажи и текущая игровая активность — различные показатели."
+  ],
+  [
+    "Ma J. Unveiling Success Drivers in Gaming: A Machine Learning Study Across Steam, Twitch, and Metacritic // International Journal of Computer Games Technology. 2025. Vol. 2025. Article 5776632.",
+    "10.1155/ijcg/5776632",
+    "Автор сопоставляет показатели нескольких платформ и их связь с доходами игр. Работа обосновывает дополнительный анализ зрительского интереса на Twitch. Ограничение: выборка коммерчески успешных игр и оценки доходов не позволяют считать полученные связи универсальными для всего рынка."
+  ],
+  [
+    "Nalluri V., Wang Y.-Y., Jeng W.-D., Chen L.-S. Extracting Advertising Elements and the Voice of Customers in Online Game Reviews // Journal of Theoretical and Applied Electronic Commerce Research. 2025. Vol. 20, No. 4. Article 321.",
+    "10.3390/jtaer20040321",
+    "Авторы используют TF-IDF, классификаторы и LDA для анализа отзывов Steam и выделения содержательных тем. Для курсовой полезна связка количественного анализа и ручной интерпретации. Ограничение: рекламный характер отзыва нельзя надёжно установить только по положительной тональности; при обучении также необходимо учитывать дисбаланс классов."
+  ],
+  [
+    "Sun H., Bie M., Li Z., Lian Z. Social signals and visibility on digital platforms: interpretable evidence from steam on what drives player activity // Entertainment Computing. 2026. Vol. 56. Article 101080.",
+    "10.1016/j.entcom.2026.101080",
+    "Работа исследует связь объёма отзывов, оценок, цены и давности релиза с активностью игроков на основе открытых данных. Для курсовой особенно полезен акцент на интерпретируемости. Ограничение: анализ 163 популярных игр и нескольких снимков активности не обеспечивает представительность всего каталога."
+  ],
+  [
+    "Guzsvinecz T., Szűcs J. Emotions in play: A length and sentiment analysis of steam reviews by player engagement mode // Heliyon. 2026. Vol. 12. Article e45258.",
+    "10.1016/j.heliyon.2026.e45258",
+    "Исследование сравнивает отзывы для различных режимов взаимодействия игроков, включая одиночную и совместную игру. В курсовой режим игры можно рассматривать отдельно от жанра. Ограничение: последние отзывы и добровольно оставленные оценки отражают активную часть аудитории, а не всех владельцев."
+  ],
+  [
+    "Zeng M., Liu W., Zheng Y. User Experience, Narrative Continuity, and Monetization in Interactive Full-Motion Video Games: Evidence from Steam User Reviews // Information. 2026. Vol. 17, No. 7. Article 678.",
+    "10.3390/info17070678",
+    "Авторы анализируют обсуждение монетизации и непрерывности повествования в отзывах об интерактивных видеоиграх. Для курсовой полезна идея предметных категорий, например «цена», «контент» и «целостность опыта». Ограничение: выводы из узкого игрового контекста требуют проверки на других жанрах."
+  ],
+  [
+    "Philp M., Nepomuceno M. V. How reviews influence product usage post-purchase: An examination of video game playtime // Journal of Business Research. 2024. Vol. 172. Article 114456.",
+    "10.1016/j.jbusres.2023.114456",
+    "Авторы сочетают полевые данные и эксперименты, исследуя влияние отзывов на использование уже купленной игры. Работа помогает обосновать связь оценок и вовлечённости. Ограничение: наблюдательный анализ курсовой сам по себе не воспроизводит экспериментальное доказательство причинного влияния."
+  ]
+]

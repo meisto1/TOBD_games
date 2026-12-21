@@ -1,0 +1,19 @@
+{
+  "hypothesis_supported": false,
+  "decision": "Не получила достаточной поддержки в пределах выборки",
+  "selected_family_by_training_baseline_cv": "RandomForest",
+  "train_games": 173,
+  "test_games": 58,
+  "baseline_test_MAE_log": 1.0003931456614799,
+  "extended_test_MAE_log": 1.0665828922984752,
+  "relative_MAE_improvement": -0.06616373465176983,
+  "paired_MAE_difference": -0.0661897466369951,
+  "paired_bootstrap_95_CI": [
+    -0.16808545962947335,
+    0.03614038235167172
+  ],
+  "bootstrap_repeats": 5000,
+  "support_rule": "relative improvement >= 0.05 and lower 95% CI of paired MAE difference > 0",
+  "interpretation": "One contemporaneous snapshot and a selected sample; not a causal effect and not a forecast.",
+  "CI_scope": "Conditional uncertainty over held-out games for these fitted models; does not cover resampling/retraining or the full Steam population."
+}

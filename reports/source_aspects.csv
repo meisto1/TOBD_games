@@ -1,0 +1,32 @@
+﻿dataset,format,kind,attribute,rows,non_missing,distinct
+catalog,CSV → реляционная таблица,categorical,genres,125855,117432,2922
+catalog,CSV → реляционная таблица,categorical,developers,125855,117413,72864
+catalog,CSV → реляционная таблица,categorical,publishers,125855,117012,64613
+catalog,CSV → реляционная таблица,numeric,hist_price_usd,125855,125855,953
+catalog,CSV → реляционная таблица,numeric,hist_peak_ccu,125855,125855,1110
+catalog,CSV → реляционная таблица,numeric,hist_total_reviews,125855,125855,5908
+xml_games,Нативный XML Steam,categorical,xml_is_free,298,298,2
+xml_games,Нативный XML Steam,categorical,xml_multiplayer,298,298,2
+xml_games,Нативный XML Steam,categorical,xml_platform_set,298,298,4
+xml_games,Нативный XML Steam,categorical,xml_deck_category,298,298,4
+xml_games,Нативный XML Steam,numeric,xml_review_count,298,298,266
+xml_games,Нативный XML Steam,numeric,xml_percent_positive,298,298,58
+xml_games,Нативный XML Steam,numeric,xml_tag_weight_sum,298,298,265
+xml_games,Нативный XML Steam,numeric,xml_price_cents,298,264,55
+json_games,JSON API магазина Steam,categorical,genre_primary,298,298,13
+json_games,JSON API магазина Steam,categorical,is_free,298,298,2
+json_games,JSON API магазина Steam,categorical,os_set,298,298,4
+json_games,JSON API магазина Steam,categorical,multiplayer,298,298,2
+json_games,JSON API магазина Steam,numeric,price_usd,298,288,50
+json_games,JSON API магазина Steam,numeric,dlc_count,298,298,16
+json_games,JSON API магазина Steam,numeric,achievements_count,298,236,88
+json_games,JSON API магазина Steam,numeric,discount_percent,298,288,17
+reviews,Неструктурированные тексты и метаданные JSON,categorical,voted_up,15055,15055,2
+reviews,Неструктурированные тексты и метаданные JSON,categorical,steam_purchase,15055,15055,2
+reviews,Неструктурированные тексты и метаданные JSON,categorical,received_for_free,15055,15055,2
+reviews,Неструктурированные тексты и метаданные JSON,categorical,written_during_early_access,15055,15055,2
+reviews,Неструктурированные тексты и метаданные JSON,numeric,playtime_at_review_minutes,15055,15055,4526
+reviews,Неструктурированные тексты и метаданные JSON,numeric,votes_up,15055,15055,87
+reviews,Неструктурированные тексты и метаданные JSON,numeric,votes_funny,15055,15055,36
+reviews,Неструктурированные тексты и метаданные JSON,numeric,comment_count,15055,15055,14
+reviews,Неструктурированные тексты и метаданные JSON,numeric,word_count,15055,15055,713

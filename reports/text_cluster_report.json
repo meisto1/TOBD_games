@@ -1,0 +1,9 @@
+{
+  "review_tfidf_shape": [
+    12981,
+    5000
+  ],
+  "topics": 6,
+  "chosen_k": 2,
+  "best_silhouette": 0.26158979133146554
+}

@@ -1,0 +1,19 @@
+{
+  "all_checks_passed": true,
+  "raw_files_sha256_checked": 1186,
+  "source_formats_passed": 4,
+  "sample_games": 298,
+  "reviews": 15055,
+  "model_games": 231,
+  "checks": [
+    "3 categorical + 3 numeric varying aspects per source",
+    "SHA-256 cached responses",
+    "one game per analytical row",
+    "unique review keys",
+    "review dates and language",
+    "valid numeric ranges",
+    "SQLite integrity and foreign keys",
+    "disjoint training/test games",
+    "target absent from numeric features"
+  ]
+}

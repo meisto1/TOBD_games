@@ -1,0 +1,10 @@
+sample_age_band,sample_volume_band,selected,model_eligible,reviews,median_players
+1_to_3_years,3000_plus,40,40,3836,181.5
+1_to_3_years,300_to_2999,40,36,2070,3.0
+1_to_3_years,30_to_299,40,24,787,0.0
+over_3_years,3000_plus,40,40,3257,70.0
+over_3_years,300_to_2999,40,33,1564,2.5
+over_3_years,30_to_299,40,9,103,0.0
+up_to_1_year,3000_plus,10,10,1000,359.0
+up_to_1_year,300_to_2999,19,18,1510,10.0
+up_to_1_year,30_to_299,29,21,928,0.0

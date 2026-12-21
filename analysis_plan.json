@@ -1,0 +1,13 @@
+{
+  "created_at_utc": "2026-11-08T20:35:07.269017+00:00",
+  "seed": 42,
+  "games_requested": 298,
+  "hypothesis": "Adding reputation and review-content features improves out-of-sample explanation of log1p(current players) beyond price, age, genre, multiplayer and review volume.",
+  "support_rule": "At least 5 percent lower test MAE plus paired bootstrap 95 percent lower confidence bound of improvement greater than zero.",
+  "target": "log1p(current_players); contemporaneous association, not forecasting or causality",
+  "test_fraction": 0.25,
+  "model_minimum_games": 100,
+  "minimum_train_games": 75,
+  "reviews": "up to 100 latest English reviews per game created in the preceding 365 days",
+  "scope": "Games available in the publisher CSV dated 2026-06-20, with >=30 historical reviews; stratified balanced sample, not representative of every Steam title."
+}
